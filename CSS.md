@@ -15,3 +15,16 @@
 
 Ref :
 * https://internetingishard.com/html-and-css/css-box-model/
+
+## CSS Selectors
+
+## Floats
+
+## Flexbox
+
+Ref : 
+* https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+
+## Responsive Design
+
+## Web Typography
