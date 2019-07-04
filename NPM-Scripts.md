@@ -47,7 +47,8 @@ npm run compile:sass
 
 ## Optional : Automatic Reload Page Changes
 ### Install NPM Live Server
+source : https://www.npmjs.com/package/live-server
 
 ```
-$ npm install live-server -g
+$ npm install -g live-server
 ```
