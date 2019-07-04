@@ -110,3 +110,8 @@ import './scss/app.scss';
     "build": "webpack --watch"
   },
 ```
+
+> You may now use the npm run build command to build your bundle with Webpack.
+```
+$ npm run build
+```
